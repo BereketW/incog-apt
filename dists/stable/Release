@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sun, 06 Dec 2026 16:06:01 +0000
+Description: Incog: incognito mode for your terminal
+Label: Incog
+Origin: Incog
+Suite: stable
+MD5Sum:
+ 4ded26f0cb3c3bc13787ba9945b34b20              996 main/binary-amd64/Packages
+ 4baa5e8f0035bbe9063138cb09cc1b56              676 main/binary-amd64/Packages.gz
+ ac647780dac4aac5806a5aabc4042e5e              996 main/binary-arm64/Packages
+ 69efcb71e321382007e4f640fb4c848f              676 main/binary-arm64/Packages.gz
+SHA1:
+ e0c280cbe8c9e8f368bdc510372b94cc8ab7fcf7              996 main/binary-amd64/Packages
+ c606e4a3237b31278c4b770b9f1b53fc1d4fa9b3              676 main/binary-amd64/Packages.gz
+ edfed7fb8525e3ceea03e921f382bfe3316ac1b6              996 main/binary-arm64/Packages
+ 2e079bb448f64d3114317cbb9317d3fbb27aaf89              676 main/binary-arm64/Packages.gz
+SHA256:
+ d9caad77aeccb6896ae5fe502f08d1f10f545bc451f6040eb118ff23db5dade9              996 main/binary-amd64/Packages
+ 14f0f728d0e15101cd502d356073cf3176c57ae83fe5070d18d072b6eef59245              676 main/binary-amd64/Packages.gz
+ 384b4165c0621b42c8dc7873614a4b590a1b21463bcff3ebca53d8938c9cd8ed              996 main/binary-arm64/Packages
+ 47dfc213ef8a090901b96c6ebcf06b426fdf6644eac7b784d18a003f0262dc9f              676 main/binary-arm64/Packages.gz
+SHA512:
+ 0ea3cb9337aff1a34aa04f7e171b59a99b781ccf6d772216a9433b752a9f20bd9b9cf3f589bc043bba93781724a08a62ad766829aeaad122b2c20eac4e812f98              996 main/binary-amd64/Packages
+ 8b01addeb81dc0b4297458aa9434e6540f94ddc8452a431f87849976d6bbe796bf2fc5a3e2e70dc23f9e49b0274c859c2a042cbfdd74246229661b5b8e6918f1              676 main/binary-amd64/Packages.gz
+ 11b5e78d2328e09c9c7ed77d2beb18adce0789ccd119cfd53a5ad1245569bc88daead3156447d3e6270efe004417e9f260543451840d4ccedba3a70c6aeb0bb7              996 main/binary-arm64/Packages
+ 937fe11e757423beb219297df15f2769e525d6ef3a1faca99799fb91ec9fb07373770c75cd444f734ed6c5e6174f9c590b9f90f05f35b01854253c98d83f9a7c              676 main/binary-arm64/Packages.gz

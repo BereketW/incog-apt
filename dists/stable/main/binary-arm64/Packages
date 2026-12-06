@@ -1,0 +1,22 @@
+Package: incog
+Architecture: arm64
+Version: 0.1.10-1
+Priority: optional
+Section: utils
+Maintainer: Bereket Wolde <163511853+BereketW@users.noreply.github.com>
+Installed-Size: 7971
+Depends: bubblewrap, libc6 (>= 2.34), libgcc-s1 (>= 4.2), libseccomp2 (>= 2.1.0)
+Recommends: zsh | bash
+Filename: pool/main/i/incog/incog_0.1.10-1_arm64.deb
+Size: 2973840
+MD5sum: 989dcbe21fdea460ca10260edb869f83
+SHA1: 0185e6bf30c6093ccb5182ee388a75ba6a5aa26b
+SHA256: a092c92fc064b5c15de639c45e64df4066011c2be3c6746ec23f79561576e066
+SHA512: 8e16d72796699a4169dc5107e14268b083284a9c72f31b92cbf4639693a7ce0a472dadcea25f6dd335625ff0138f7860e49b71111ecbb80e906f9347eac86514
+Homepage: https://github.com/BereketW/incog
+Description: isolated terminal sessions using bubblewrap
+ Incog runs shells and commands in mount namespaces with optional
+ ephemeral homes or managed identity profiles. Policies control
+ filesystem and network exposure; developer tool adapters isolate
+ Claude Code, Codex, and git config per profile.
+
