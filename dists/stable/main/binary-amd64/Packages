@@ -42,3 +42,25 @@ Description: isolated terminal sessions using bubblewrap
  filesystem and network exposure; developer tool adapters isolate
  Claude Code, Codex, and git config per profile.
 
+Package: incog
+Architecture: amd64
+Version: 0.1.12-1
+Priority: optional
+Section: utils
+Maintainer: Bereket Wolde <163511853+BereketW@users.noreply.github.com>
+Installed-Size: 8155
+Depends: bubblewrap, libc6 (>= 2.34), libgcc-s1 (>= 4.2), libseccomp2 (>= 2.1.0)
+Recommends: zsh | bash
+Filename: pool/main/i/incog/incog_0.1.12-1_amd64.deb
+Size: 2860548
+MD5sum: 841acffe6228b40c3fc14de2343dd10c
+SHA1: 58b681c62125bc61b926d2eac0f6c7d008ba5241
+SHA256: 1bab03716e9dcfd5798c5d940c0555f16a05fd69504963bb5590f4f8c51a2bec
+SHA512: f43b5f08fa0a86e5f98dd82c09faff942f6bea0743e5d7b0cbbd8a3477389a2511a662949ed275a9364e5eb59d217c2f46bb98f812e146d1e7516e853fe8bbf7
+Homepage: https://github.com/BereketW/incog
+Description: isolated terminal sessions using bubblewrap
+ Incog runs shells and commands in mount namespaces with optional
+ ephemeral homes or managed identity profiles. Policies control
+ filesystem and network exposure; developer tool adapters isolate
+ Claude Code, Codex, and git config per profile.
+
