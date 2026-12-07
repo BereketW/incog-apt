@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 10:33:59 +0000
+Date: Mon, 07 Dec 2026 12:01:19 +0000
 Description: Incog: incognito mode for your terminal
 Label: Incog
 Origin: Incog
 Suite: stable
 MD5Sum:
- c1a2167dc4181c6f0acddfcde37c3a5d             2411 Release
+ f9a88c7da5f867ee63097a38d0af3cb0             2411 Release
  b64876fd0ec2c929c4773fdf66b728fa             3984 main/binary-amd64/Packages
  cb8364d44b48327c4d0e873ceb9d0f8d             1278 main/binary-amd64/Packages.gz
  b1a322becf3e02ac5766097cc73a4104             3984 main/binary-arm64/Packages
  f56b7fa022e37d8b30946a8dee1bdb2c             1271 main/binary-arm64/Packages.gz
 SHA1:
- 3262efcf193aa726f3f40fe4b8c923d6933dad57             2411 Release
+ 409aff75e07bd945e10e2f53ae3d40e586153a52             2411 Release
  5657dba6a25cfc6f914f91c7d77db6d909aae291             3984 main/binary-amd64/Packages
  29e1d4352e60ff99dc88a69b3e51f31e29de5f94             1278 main/binary-amd64/Packages.gz
  2d742117256e35bb61bdd0c339f0b9f95ff9eb99             3984 main/binary-arm64/Packages
  f9225db4ed6bf55f25c4c95773a99def869009f9             1271 main/binary-arm64/Packages.gz
 SHA256:
- a9e2285bdd5dde9966b9766b3ae0a06ee07eee3ac24178914135536f2bbef5fb             2411 Release
+ a6f324bd2807ac81c45284c13a0bd96c3fbd18497b2acc3b23b0e4c60101d157             2411 Release
  db60a5b57e7798ef0fd7b5a25aaf572d7544ae941de23ee06b8ae4fcc8000c3d             3984 main/binary-amd64/Packages
  de7989c781b30dfeae46442503e6522483bf5d33b1dd375b45c4af3615b238a5             1278 main/binary-amd64/Packages.gz
  6e13dee6511a8261b24471e7f0a6ed43e48063a565bb621664bee5ea26314d57             3984 main/binary-arm64/Packages
  a4f7efdecfe9e1accf673d75d704dadb4484d6e210b8eaa460dc200a1bb25319             1271 main/binary-arm64/Packages.gz
 SHA512:
- 688e841d3bf57e742566dd7cb706aaf7f69a0e361fe99b2118adb2dfbfa3bc4623b0030fbbf9010bb0dde5feab81482a3301ec38276af1e293ae87aded7017ed             2411 Release
+ d9cebc9380eb6aa9137b679fc1aa805dd74f1416f6af7633b767c82b6e271ca90380b2c7e544124e3525210f6db02dd700f25558c4dc9febc9036b083df19739             2411 Release
  e3137fce55629068f47a39897feee0de2e9fce2442cc5633bca859792db42abc4ddb5e96b707e44e0ca5620e161b79892ac620253d0f424b5ccb52dc7351b778             3984 main/binary-amd64/Packages
  49de28ce56a814a1b0dbdb6afb3e015e5876612708f313bf9068cec2ceffe4c196f4f2a372552c5732e4ac3e55dba4f174d232ffce562899a3786e93268e70dc             1278 main/binary-amd64/Packages.gz
  039f4139f17966208e56fef1b5663007689d2591a62e12f3fa7fd5646f439439c8b4c794d8e6e4e7f7eb443ce1c54ca4bdd21417ff77a7d6e6a51c139eb5533d             3984 main/binary-arm64/Packages
  8b3d29014b3bca4f941b0c736cb90bc385f0d57711113029c1db89f3a3d24e1c10d1c7aaee903e9c97e06f04192d566b543c5beb1431e442dd17569d31516a7d             1271 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMaBzNzZz0cOEaUQlwy36v0FICigUCaxaLlwAKCRBwy36v0FIC
-iqvfAP44GIlTGIcRMIFDaluWkSeAOzT2eJ680yI1RUUqFdkGjgEAxs3lMMP0vtkV
-vWd1QX+Co1zGn/mBaOhK7nvubewIdw0=
-=obON
+iHUEARYKAB0WIQRMaBzNzZz0cOEaUQlwy36v0FICigUCaxagDwAKCRBwy36v0FIC
+in5rAQD2OAfRg00kABwFXL2wUCLEAc51RFBHRuBFO0CfTiHCVAD/RSpOGT18um6i
+aQ4vBpM+M+CQuLD8E9K0FLe/nPJmRwg=
+=p+TV
 -----END PGP SIGNATURE-----
